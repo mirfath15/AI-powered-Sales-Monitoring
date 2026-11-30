@@ -1,0 +1,10 @@
+{
+  "description": "A sales call intelligence dashboard for managers to review conversations, spot customer intent and risks, and coordinate timely follow-ups with their teams.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
